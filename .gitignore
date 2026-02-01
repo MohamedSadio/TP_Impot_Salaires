@@ -1,0 +1,23 @@
+# Fichiers compilés
+target/
+*.class
+
+# Fichiers de l'IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Fichiers de log
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de sauvegarde
+*~
+*.swp
+*.swo
